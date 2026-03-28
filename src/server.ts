@@ -1,16 +1,16 @@
 import { createApp } from './infrastructure/web/app';
 import { initDb } from './infrastructure/persistence/db';
 
-const PORT = 3000;
+const PORT = 3001;
 
 async function startServer() {
-  await initDb();
+    await initDb();
 
-  const app = createApp();
+    const app = createApp();
 
-  app.listen(PORT, () => {
-    console.log(`Server running on http://localhost:${PORT}`);
-  });
+    app.listen(PORT, () => {
+        console.log(`Server running on http://localhost:${PORT}`);
+    });
 }
 
 startServer();
