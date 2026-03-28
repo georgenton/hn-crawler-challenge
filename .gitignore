@@ -4,3 +4,5 @@ coverage/
 .vite/
 *.db
 hn_logs.db
+.DS_Store
+__MACOSX/
