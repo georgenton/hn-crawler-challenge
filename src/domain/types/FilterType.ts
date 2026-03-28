@@ -1,0 +1,1 @@
+export type FilterType = "more-than-5-words" | "less-or-equal-5-words";
