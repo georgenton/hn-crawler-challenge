@@ -1,12 +1,19 @@
-import express from "express";
+import express from 'express';
+import { initDb } from './infrastructure/persistence/db';
 
 const app = express();
-const PORT = 3001;
+const PORT = 3000;
 
 app.get('/health', (_req, res) => {
-    res.json({ status: "ok" });
+  res.json({ status: 'ok' });
 });
 
-app.listen(PORT, () => {
-    console.log(`Server running at http://localhost:${PORT}`);
-});
+async function startServer() {
+  await initDb();
+
+  app.listen(PORT, () => {
+    console.log(`Server running on http://localhost:${PORT}`);
+  });
+}
+
+startServer();
