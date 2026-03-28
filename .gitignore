@@ -6,3 +6,4 @@ coverage/
 hn_logs.db
 .DS_Store
 __MACOSX/
+hn_logs.db
